@@ -1,6 +1,6 @@
 name: bloc_buddy_generator
 description: A lightweight Dart CLI generator that creates clean BLoC, event, and state files for Flutter projects.
-version: 1.0.1
+version: 1.0.2
 repository: https://github.com/RituCodeLab/bloc_buddy_generator
 
 topics:
