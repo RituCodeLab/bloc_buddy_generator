@@ -1,3 +1,8 @@
+## 1.0.1
+
+- Fix MIT license recognition.
+- Improve package publishing metadata.
+
 ## 1.0.0
 
 - Initial release.
